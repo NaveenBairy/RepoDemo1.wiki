@@ -1,2 +1,2 @@
-Welcome to the RepoDemo1 wiki!
-* > 1. * * `__**This is my first Wiki for learning**__`
+****Welcome to the RepoDemo1 wiki!****
+This is my first Wiki for learning
